@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm KIRAN R K</h1>
+<h1 align="center">Hi 👋,I'm KIRAN R K</h1>
 <h3 align="center">Full-Stack Developer | Exploring AI & Machine Learning | Building Practical Solutions</h3>
 
 - 🔭 I’m currently working on **HYDRA – AI Agent Project**

@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=KIRANRK-codes&label=Profile%20views&color=0e75b6&style=flat" alt="KIRANRK-codes" /> </p>
 
-<p align="left"> <a href="https://github.com/KIRANRK-codes"><img src="https://github-profile-trophy.vercel.app/?username=KIRANRK-codes" alt="KIRANRK-codes" /></a> </p>
+<p align="left"> <a href="https://github.com/KIRANRK-codes"><img src="https://github.com/KIRANRK-codes" alt="KIRANRK-codes" /></a> </p>
 
 - 🔭 I’m currently working on **HYDRA – Personal AI Agent**
 

@@ -29,6 +29,6 @@
 
 
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kiranrk-codes&show_icons=true&locale=en" alt="kiranrk-codes" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=KIRANRK-codes&show_icons=true&locale=en" alt="KIRANRK-codes" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kiranrk-codes&" alt="kiranrk-codes" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=KIRANRK-codes&" alt="KIRANRK-codes" /></p>

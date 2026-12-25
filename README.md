@@ -1,124 +1,145 @@
-<!-- ================= HEADER ================= --><h1 align="center">👋 Hi, I'm KIRAN R K</h1><h3 align="center">
-  BCA Graduate | Aspiring Full-Stack Developer | AI Enthusiast
-</h3><p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=BCA+Graduate+from+India;Aspiring+Full-Stack+Developer;Building+HYDRA+Personal+AI+Agent;Learning+and+Building+Every+Day" alt="Typing Animation" />
-</p><p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KIRANRK-codes&label=PROFILE+VIEWS&color=00FF99&style=for-the-badge" alt="Profile Views" />
-</p><p align="center">
-  <a href="https://github.com/KIRANRK-codes">
-    <img src="https://img.shields.io/badge/GitHub-KIRANRK--codes-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="mailto:kiranrudrappa7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>---
+<!--
+  KIRAN R K | GitHub Profile README
+  Theme: Midnight / Neon Green
+--><div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07110D,50:0B2418,100:00FF99&text=KIRAN%20R%20K&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=16&descAlignY=65&animation=fadeIn" width="100%" alt="Kiran RK Banner"/><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=BCA+Graduate+from+India;Aspiring+Full-Stack+Developer;Building+HYDRA+Personal+AI+Agent;Turning+Ideas+Into+Digital+Experiences" alt="Typing animation"/><br/><a href="https://github.com/KIRANRK-codes">
+<img src="https://komarev.com/ghpvc/?username=KIRANRK-codes&style=for-the-badge&color=00FF99&label=PROFILE+VIEWS" alt="Profile views"/>
+</a><a href="mailto:kiranrudrappa7@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-00FF99?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
+</a><a href="https://github.com/KIRANRK-codes?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-EXPLORE-161B22?style=for-the-badge&logo=github&logoColor=00FF99" alt="Projects"/>
+</a></div>---
 
-<!-- ================= ABOUT ME ================= -->👨‍💻 About Me
+01 / ABOUT ME
 
-Hello! I'm KIRAN R K, a Bachelor of Computer Applications (BCA) graduate from India, interested in software development, modern web technologies and artificial intelligence.
+name: Kiran R K
+education: Bachelor of Computer Applications (BCA)
+role: Aspiring Full-Stack Developer
+location: India
 
-I enjoy learning new technologies, building practical applications and turning ideas into functional digital experiences.
+interests:
+  - Full-Stack Development
+  - Artificial Intelligence
+  - Web Application Development
+  - Automation
 
-- 🎓 Education: Bachelor of Computer Applications (BCA)
-- 💻 Career Interest: Full-Stack Development
-- 🔭 Currently Working On: HYDRA – Personal AI Agent
-- 🌱 Currently Learning: JavaScript, Python, React.js and Node.js
-- 👯 Looking to Collaborate On: Web Development Projects
-- 🤝 Looking for Help With: AI Agent Development and Full-Stack Architecture
-- 💬 Ask Me About: HTML, CSS, JavaScript, React and Python
-- 📫 Email: kiranrudrappa7@gmail.com
+currently_building:
+  - HYDRA Personal AI Agent
+
+currently_learning:
+  - JavaScript
+  - Python
+  - React.js
+  - Node.js
+
+collaboration:
+  - Web Development Projects
+  - AI Agent Development
+
+I'm a BCA graduate passionate about software development, modern web technologies and artificial intelligence.
+
+I enjoy exploring new technologies, developing practical applications and transforming creative ideas into functional digital experiences.
+
+My approach: Learn continuously. Build practically. Improve consistently.
 
 ---
 
-<!-- ================= TECH STACK ================= -->⚡ Languages and Tools
+02 / CURRENT FOCUS
 
-🎨 Frontend Development
+<div align="center">Area| Current Focus
+🎓 Education| BCA Graduate
+💻 Development| Full-Stack Web Development
+🤖 AI| Personal AI Agent Development
+🚀 Main Project| HYDRA
+🌱 Learning| JavaScript, Python, React, Node.js
+🤝 Collaboration| Web Development Projects
 
-<p align="left">
-  <a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/></a>
-  <a href="https://www.w3schools.com/css/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/></a>
-  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/></a>
-  <a href="https://angular.io"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" width="45" height="45" alt="Angular"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45" height="45" alt="Tailwind CSS"/></a>
-  <a href="https://nextjs.org/"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="45" height="45" alt="Next.js"/></a>
-</p>⚙️ Backend Development
+</div>---
 
-<p align="left">
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/></a>
-  <a href="https://nodejs.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/></a>
-  <a href="https://expressjs.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express"/></a>
-  <a href="https://flask.palletsprojects.com/"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="45" height="45" alt="Flask"/></a>
-  <a href="https://www.djangoproject.com/"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="45" height="45" alt="Django"/></a>
-</p>🗄️ Database Technologies
+03 / FEATURED PROJECTS
 
-<p align="left">
-  <a href="https://www.postgresql.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/></a>
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/></a>
-  <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" height="45" alt="MongoDB"/></a>
-  <a href="https://www.microsoft.com/en-us/sql-server"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="45" height="45" alt="SQL Server"/></a>
-</p>🔧 Tools, Platforms and Other Technologies
+🐉 HYDRA — Personal AI Agent
 
-<p align="left">
-  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/></a>
-  <a href="https://github.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/></a>
-  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45" alt="Docker"/></a>
-  <a href="https://firebase.google.com/"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="45" height="45" alt="Firebase"/></a>
-  <a href="https://aws.amazon.com/amplify/"><img src="https://docs.amplify.aws/assets/logo-dark.svg" width="45" height="45" alt="AWS Amplify"/></a>
-  <a href="https://cloud.google.com"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="45" height="45" alt="Google Cloud"/></a>
-  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/></a>
-  <a href="https://kubernetes.io"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="45" height="45" alt="Kubernetes"/></a>
-  <a href="https://www.framer.com/"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="45" height="45" alt="Framer"/></a>
-  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/></a>
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/></a>
-  <a href="https://www.w3schools.com/cpp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/></a>
-  <a href="https://www.oracle.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="45" height="45" alt="Oracle"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/></a>
-  <a href="https://reactnative.dev/"><img src="https://reactnative.dev/img/header_logo.svg" width="45" height="45" alt="React Native"/></a>
-  <a href="https://www.photoshop.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="45" height="45" alt="Photoshop"/></a>
-  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/></a>
-  <a href="https://seaborn.pydata.org/"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="45" height="45" alt="Seaborn"/></a>
-  <a href="https://dotnet.microsoft.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" width="45" height="45" alt=".NET"/></a>
-  <a href="https://developer.android.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="45" height="45" alt="Android"/></a>
-</p>---
+An ongoing personal AI assistant project exploring intelligent conversations and browser automation.
 
-<!-- ================= PROJECTS ================= -->🚀 What I'm Building
-
-🐉 HYDRA – Personal AI Agent
-
-Working on a personal AI assistant project focused on intelligent conversations and browser automation.
+"AI Agents" "Automation" "Browser Interaction"
 
 🌱 Plant Heaven
 
-A plant-themed website and e-commerce project developed during my web development internship.
+A plant-themed website and e-commerce project developed as part of my web development internship.
+
+"HTML" "CSS" "JavaScript" "React" "Node.js"
 
 👨‍💻 Employee Management System
 
-A Python Flask application for managing employee records with login authentication and dashboard functionality.
+A Flask-based employee management application featuring login authentication, employee records and a dashboard.
 
----
+"Python" "Flask" "SQLite" "HTML" "CSS" "JavaScript"
 
-<!-- ================= GITHUB STATS ================= -->📊 GitHub Analytics
+<div align="center"><a href="https://github.com/KIRANRK-codes?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-00FF99?style=for-the-badge&logo=github&logoColor=black" alt="Explore projects"/>
+</a></div>---
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=KIRANRK-codes&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KIRANRK-codes&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p><p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=KIRANRK-codes&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+04 / TECHNOLOGY STACK
+
+Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,angular,tailwind,nextjs" alt="Frontend technologies"/>
+</p>Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,nodejs,express,flask,django" alt="Backend technologies"/>
+</p>Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" alt="Database technologies"/>
+</p>Development Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,firebase,aws,gcp,linux,kubernetes,java,cpp,c,ts,photoshop" alt="Development tools"/>
+</p>Additional Technologies
+
+<p align="left">
+<a href="https://www.oracle.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="40" alt="Oracle"/></a>
+<a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" alt="Pandas"/></a>
+<a href="https://seaborn.pydata.org/"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40" alt="Seaborn"/></a>
+<a href="https://www.microsoft.com/en-us/sql-server"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="40" alt="SQL Server"/></a>
+<a href="https://www.framer.com/"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="40" alt="Framer"/></a>
+<a href="https://www.photoshop.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" alt="Photoshop"/></a>
+<a href="https://www.android.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="40" alt="Android"/></a>
+<a href="https://www.dotnet.microsoft.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" width="40" alt=".NET"/></a>
+<a href="https://reactnative.dev/"><img src="https://reactnative.dev/img/header_logo.svg" width="40" alt="React Native"/></a>
+<a href="https://unity.com/"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" width="40" alt="Unity"/></a>
 </p>---
 
-<!-- ================= SUPPORT ================= -->☕ Support My Work
+05 / GITHUB ANALYTICS
 
-<p align="center">
-  <a href="https://www.buymeacoffee.com/@KIRANRK-codes">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee"/>
-  </a>
-</p>---
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=KIRANRK-codes&show_icons=true&theme=github_dark&hide_border=true&title_color=00FF99&icon_color=00FF99&text_color=C9D1D9" alt="GitHub statistics"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KIRANRK-codes&layout=compact&theme=github_dark&hide_border=true&title_color=00FF99&text_color=C9D1D9" alt="Top languages"/><br/><br/>
 
-<!-- ================= FOOTER ================= --><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF99&height=120&section=footer" width="100%" alt="Footer"/>
-</p><h3 align="center">
-  💚 Code • Create • Learn • Repeat
-</h3><p align="center">
-  <i>Building something meaningful, one commit at a time.</i>
-</p>
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=KIRANRK-codes&theme=dark&hide_border=true&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" alt="GitHub streak"/></div>---
+
+06 / CONTRIBUTION ACTIVITY
+
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=KIRANRK-codes&bg_color=0d1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/></div>---
+
+07 / CONTRIBUTION SNAKE
+
+<div align="center"><img src="https://raw.githubusercontent.com/KIRANRK-codes/KIRANRK-codes/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/></div>---
+
+08 / CONNECT WITH ME
+
+<div align="center"><a href="https://github.com/KIRANRK-codes">
+<img src="https://img.shields.io/badge/GitHub-KIRANRK--codes-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a><a href="mailto:kiranrudrappa7@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a><br/><br/>
+
+<a href="https://www.buymeacoffee.com/@KIRANRK-codes">
+<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee"/>
+</a></div>---
+
+<div align="center">💚 CODE. CREATE. LEARN. REPEAT.
+
+Building something meaningful, one commit at a time.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:07110D&height=110&section=footer" width="100%" alt="Footer"/></div>

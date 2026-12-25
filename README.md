@@ -10,7 +10,7 @@
 </a></div>---
 
 
-<div align="center">Area| Current Focus
+<div align="center"> Current Focus
 🎓 Education| BCA Graduate
 💻 Development| Full-Stack Web Development
 🤖 AI| Personal AI Agent Development

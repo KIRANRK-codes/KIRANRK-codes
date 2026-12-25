@@ -11,35 +11,25 @@
 
 01 / ABOUT ME
 
-name: Kiran R K
-education: Bachelor of Computer Applications (BCA)
-role: Aspiring Full-Stack Developer
-location: India
+NAME: Kiran R K
 
-interests:
+EDUCATION: Bachelor of Computer Applications (BCA)
+
+ROLE: Aspiring Full-Stack Developer
+
+INTERESTS:
   - Full-Stack Development
   - Artificial Intelligence
   - Web Application Development
   - Automation
 
-currently_building:
+CURRENTLY_BUILDING:
   - HYDRA Personal AI Agent
 
-currently_learning:
-  - JavaScript
-  - Python
-  - React.js
-  - Node.js
 
-collaboration:
+Collaboration:
   - Web Development Projects
   - AI Agent Development
-
-I'm a BCA graduate passionate about software development, modern web technologies and artificial intelligence.
-
-I enjoy exploring new technologies, developing practical applications and transforming creative ideas into functional digital experiences.
-
-My approach: Learn continuously. Build practically. Improve consistently.
 
 ---
 
@@ -118,19 +108,32 @@ Frontend
 
 <img width="80%" src="https://streak-stats.demolab.com?user=KIRANRK-codes&theme=dark&hide_border=true&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" alt="GitHub streak"/></div>---
 
-06 / CONTRIBUTION ACTIVITY
 
+## 06 / CONTRIBUTION ACTIVITY
 
 <p align="center">
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KIRANRK-codes&bg_color=0d1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true"
-    alt="GitHub Contribution Activity Graph"
+    alt="Kiran R K's GitHub contribution activity graph"
     width="100%"
   />
 </p>
-07 / CONTRIBUTION SNAKE
 
-<div align="center"><img src="https://raw.githubusercontent.com/KIRANRK-codes/KIRANRK-codes/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/></div>---
+---
+
+## 07 / CONTRIBUTION SNAKE
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/KIRANRK-codes/KIRANRK-codes/output/github-contribution-grid-snake-dark.svg"
+    alt="Kiran R K's GitHub contribution snake animation"
+    width="100%"
+  />
+</p>
+
+---
+
+
 
 08 / CONNECT WITH ME
 

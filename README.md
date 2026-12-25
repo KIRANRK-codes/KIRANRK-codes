@@ -9,31 +9,6 @@
 <img src="https://img.shields.io/badge/PROJECTS-EXPLORE-161B22?style=for-the-badge&logo=github&logoColor=00FF99" alt="Projects"/>
 </a></div>---
 
-01 / ABOUT ME
-
-NAME: Kiran R K
-
-EDUCATION: Bachelor of Computer Applications (BCA)
-
-ROLE: Aspiring Full-Stack Developer
-
-INTERESTS:
-  - Full-Stack Development
-  - Artificial Intelligence
-  - Web Application Development
-  - Automation
-
-CURRENTLY_BUILDING:
-  - HYDRA Personal AI Agent
-
-
-Collaboration:
-  - Web Development Projects
-  - AI Agent Development
-
----
-
-02 / CURRENT FOCUS
 
 <div align="center">Area| Current Focus
 🎓 Education| BCA Graduate
@@ -45,7 +20,7 @@ Collaboration:
 
 </div>---
 
-03 / FEATURED PROJECTS
+
 
 🐉 HYDRA — Personal AI Agent
 
@@ -69,7 +44,7 @@ A Flask-based employee management application featuring login authentication, em
 <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-00FF99?style=for-the-badge&logo=github&logoColor=black" alt="Explore projects"/>
 </a></div>---
 
-04 / TECHNOLOGY STACK
+TECHNOLOGY STACK
 
 Frontend
 
@@ -102,14 +77,14 @@ Frontend
 <a href="https://unity.com/"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" width="40" alt="Unity"/></a>
 </p>---
 
-05 / GITHUB ANALYTICS
+GITHUB ANALYTICS
 
 <div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=KIRANRK-codes&show_icons=true&theme=github_dark&hide_border=true&title_color=00FF99&icon_color=00FF99&text_color=C9D1D9" alt="GitHub statistics"/><img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KIRANRK-codes&layout=compact&theme=github_dark&hide_border=true&title_color=00FF99&text_color=C9D1D9" alt="Top languages"/><br/><br/>
 
 <img width="80%" src="https://raw.githubusercontent.com/KIRANRK-codes/KIRANRK-codes/main/github-analytics.svg?v=2" alt="GitHub Contribution Analytics"/></div>---
 
 
-## 06 / CONTRIBUTION ACTIVITY
+ CONTRIBUTION ACTIVITY
 
 <p align="center">
   <img
@@ -121,7 +96,7 @@ Frontend
 
 ---
 
-## 07 / CONTRIBUTION SNAKE
+CONTRIBUTION SNAKE
 
 <p align="center">
   <img
@@ -135,7 +110,7 @@ Frontend
 
 
 
-08 / CONNECT WITH ME
+CONNECT WITH ME
 
 <div align="center"><a href="https://github.com/KIRANRK-codes">
 <img src="https://img.shields.io/badge/GitHub-KIRANRK--codes-181717?style=for-the-badge&logo=github" alt="GitHub"/>

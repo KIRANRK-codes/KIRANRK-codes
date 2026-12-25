@@ -1,4 +1,3 @@
-
 name: GitHub Contribution Analytics
 
 on:
@@ -26,16 +25,17 @@ jobs:
           const fs = require("fs");
 
           async function main() {
-            const to = new Date();
-            const from = new Date(to);
-            from.setUTCDate(from.getUTCDate() - 364);
+            const today = new Date().toISOString().slice(0, 10);
+
+            const startDate = new Date(today + "T00:00:00Z");
+            startDate.setUTCDate(startDate.getUTCDate() - 364);
+            const fromDate = startDate.toISOString().slice(0, 10);
 
             const query = `
               query($login: String!, $from: DateTime!, $to: DateTime!) {
                 user(login: $login) {
                   contributionsCollection(from: $from, to: $to) {
                     contributionCalendar {
-                      totalContributions
                       weeks {
                         contributionDays {
                           date
@@ -53,15 +53,15 @@ jobs:
               {
                 method: "POST",
                 headers: {
-                  Authorization: `Bearer ${process.env.GH_TOKEN}`,
+                  Authorization: "Bearer " + process.env.GH_TOKEN,
                   "Content-Type": "application/json"
                 },
                 body: JSON.stringify({
                   query,
                   variables: {
                     login: process.env.GH_USERNAME,
-                    from: from.toISOString(),
-                    to: to.toISOString()
+                    from: fromDate + "T00:00:00Z",
+                    to: today + "T23:59:59Z"
                   }
                 })
               }
@@ -70,9 +70,7 @@ jobs:
             const result = await response.json();
 
             if (!response.ok || result.errors || !result.data?.user) {
-              throw new Error(
-                JSON.stringify(result.errors || result)
-              );
+              throw new Error(JSON.stringify(result.errors || result));
             }
 
             const calendar =
@@ -80,50 +78,48 @@ jobs:
 
             const days = calendar.weeks
               .flatMap(week => week.contributionDays)
+              .filter(day => day.date >= fromDate && day.date <= today)
               .sort((a, b) => a.date.localeCompare(b.date));
 
             const counts = new Map(
               days.map(day => [day.date, day.contributionCount])
             );
 
-            let currentStreak = 0;
+            const totalContributions = days.reduce(
+              (total, day) => total + day.contributionCount,
+              0
+            );
+
             let longestStreak = 0;
             let runningStreak = 0;
 
             for (const day of days) {
               if (day.contributionCount > 0) {
                 runningStreak++;
-                longestStreak = Math.max(
-                  longestStreak,
-                  runningStreak
-                );
+                longestStreak = Math.max(longestStreak, runningStreak);
               } else {
                 runningStreak = 0;
               }
             }
 
-            const today = new Date().toISOString().slice(0, 10);
-            const yesterdayDate = new Date();
-            yesterdayDate.setUTCDate(
-              yesterdayDate.getUTCDate() - 1
-            );
+            const yesterdayDate = new Date(today + "T00:00:00Z");
+            yesterdayDate.setUTCDate(yesterdayDate.getUTCDate() - 1);
             const yesterday = yesterdayDate.toISOString().slice(0, 10);
 
-            let anchor = counts.get(today) > 0
-              ? today
-              : yesterday;
+            let currentStreak = 0;
+            let anchor = counts.get(today) > 0 ? today : yesterday;
 
             while (counts.get(anchor) > 0) {
               currentStreak++;
 
-              const previous = new Date(anchor + "T00:00:00Z");
-              previous.setUTCDate(previous.getUTCDate() - 1);
-              anchor = previous.toISOString().slice(0, 10);
+              const previousDate = new Date(anchor + "T00:00:00Z");
+              previousDate.setUTCDate(previousDate.getUTCDate() - 1);
+              anchor = previousDate.toISOString().slice(0, 10);
             }
 
             const data = {
               username: process.env.GH_USERNAME,
-              totalContributions: calendar.totalContributions,
+              totalContributions,
               currentStreak,
               longestStreak,
               updatedAt: new Date().toISOString()
@@ -163,7 +159,7 @@ jobs:
       - name: Commit updated analytics
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add analytics.json github-analytics.svg
           git diff --cached --quiet || (
             git commit -m "Update GitHub contribution analytics" &&

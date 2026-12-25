@@ -120,8 +120,14 @@ Frontend
 
 06 / CONTRIBUTION ACTIVITY
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=KIRANRK-codes&bg_color=0d1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/></div>---
 
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KIRANRK-codes&bg_color=0d1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true"
+    alt="GitHub Contribution Activity Graph"
+    width="100%"
+  />
+</p>
 07 / CONTRIBUTION SNAKE
 
 <div align="center"><img src="https://raw.githubusercontent.com/KIRANRK-codes/KIRANRK-codes/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/></div>---

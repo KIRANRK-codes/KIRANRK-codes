@@ -116,7 +116,7 @@ Frontend
 
 <div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=KIRANRK-codes&show_icons=true&theme=github_dark&hide_border=true&title_color=00FF99&icon_color=00FF99&text_color=C9D1D9" alt="GitHub statistics"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KIRANRK-codes&layout=compact&theme=github_dark&hide_border=true&title_color=00FF99&text_color=C9D1D9" alt="Top languages"/><br/><br/>
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=KIRANRK-codes&theme=dark&hide_border=true&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" alt="GitHub streak"/></div>---
+<img width="80%" src="https://streak-stats.demolab.com?user=KIRANRK-codes&theme=dark&hide_border=true&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" alt="GitHub streak"/></div>---
 
 06 / CONTRIBUTION ACTIVITY
 

@@ -1,0 +1,14 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+    <rect width="900" height="190" rx="16" fill="#0d1117"/>
+    <text x="35" y="42" fill="#00FF99" font-size="20" font-family="Arial" font-weight="bold">GITHUB CONTRIBUTION ANALYTICS</text>
+    <g font-family="Arial" text-anchor="middle">
+      <text x="150" y="105" fill="#C9D1D9" font-size="15">TOTAL CONTRIBUTIONS</text>
+      <text x="150" y="150" fill="#00FF99" font-size="34" font-weight="bold">117</text>
+      <text x="450" y="105" fill="#C9D1D9" font-size="15">CURRENT STREAK</text>
+      <text x="450" y="150" fill="#00FF99" font-size="34" font-weight="bold">10 days</text>
+      <text x="750" y="105" fill="#C9D1D9" font-size="15">LONGEST STREAK</text>
+      <text x="750" y="150" fill="#00FF99" font-size="34" font-weight="bold">10 days</text>
+    </g>
+    <text x="35" y="178" fill="#8b949e" font-size="10" font-family="Arial">Updated: 2026-12-25T16:35:42.268Z</text>
+  </svg>

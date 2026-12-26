@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/EMAIL-CONTACT-00FF99?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
 </a><a href="https://github.com/KIRANRK-codes?tab=repositories">
 <img src="https://img.shields.io/badge/PROJECTS-EXPLORE-161B22?style=for-the-badge&logo=github&logoColor=00FF99" alt="Projects"/>
-</a></div>---
+</a></div>
 
 
 <div align="center"> Current Focus

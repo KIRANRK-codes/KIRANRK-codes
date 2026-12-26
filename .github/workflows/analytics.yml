@@ -1,6 +1,12 @@
 name: GitHub Contribution Analytics
 
 on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "analytics.json"
+      - "github-analytics.svg"
   workflow_dispatch:
   schedule:
     - cron: "20 3 * * *"

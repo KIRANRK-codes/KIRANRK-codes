@@ -88,9 +88,7 @@ GITHUB ANALYTICS
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KIRANRK-codes&bg_color=0d1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true"
-    alt="Kiran R K's GitHub contribution activity graph"
-    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=KIRANRK-codes&bg_color=0d1117&color=00FF99&line=00FF99&point=FFFFFF&area=true&hide_border=true&v=2"
   />
 </p>
 
